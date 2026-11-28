@@ -3,11 +3,18 @@
   "versao_schema": 1,
   "versoes": [
     {
+      "versao": "1.5.5",
+      "data": "2026-11-28",
+      "edicao": "Definitive Edition",
+      "notas": "• Melhorado: o Gerador de Imagens encontra o botão de baixar com mais facilidade, espera o download terminar e confere se a imagem chegou inteira antes de seguir. Se os botões do ChatGPT mudarem, ele salva a imagem direto da página.\n• Melhorado: o Gerador fecha as janelas de download e de tela cheia com mais cuidado, sem clicar em imagens antigas da conversa.\n• Corrigido: se você fechar o navegador do Gerador no meio do trabalho, ele percebe, devolve o prompt para a fila e pausa, sem abrir outro navegador sozinho e sem marcar a sessão com erro.\n• Corrigido: ao encerrar o LocalInsta, os navegadores do Gerador também são fechados. Se algum tiver sobrado de uma vez anterior, ele é fechado quando o LocalInsta abrir de novo.\n• Corrigido: parar o Gerador não conta mais como erro da sessão, e o botão Abrir não deixa abrir a mesma sessão que o Gerador está usando.",
+      "instalador": "Instalador_LocalInsta_v1.5.5_Definitive_Edition.exe"
+    },
+    {
       "versao": "1.5.4",
       "data": "2026-11-28",
       "edicao": "Definitive Edition",
       "notas": "• Corrigido: stories (e posts) que eram publicados mas ficavam como \"falhou\" e eram repetidos 2 a 3 vezes no dia. Depois que o robô clica em publicar, agora sempre registra como publicado, mesmo sem confirmação do Instagram.\n• Melhorado: \"Iniciar com o PC\" aparece só na conta principal. \"Iniciar automação\" continua separado por conta (ao ligar o PC, só posta quem estiver com a automação ligada).",
-      "instalador": "Instalador_LocalInsta_v1.5.4_Definitive_Edition.exe"
+      "instalador": ""
     },
     {
       "versao": "1.5.3",
